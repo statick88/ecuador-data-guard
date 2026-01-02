@@ -1,0 +1,217 @@
+# ============================================================================
+# Ecuador Data Guard - .gitignore
+# ============================================================================
+
+# Environment Variables
+.env
+.env.local
+.env.development
+.env.production
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+ENV/
+env/
+.venv
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# FastAPI
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+
+# Alembic
+alembic/versions/*.pyc
+alembic/versions/*.pyo
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Data and uploads
+backend/data/*
+!backend/data/.gitkeep
+backend/data/certificates/*
+!backend/data/certificates/.gitkeep
+backend/data/uploads/*
+!backend/data/uploads/.gitkeep
+backend/data/chroma_db/*
+!backend/data/chroma_db/.gitkeep
+backend/data/normative/*
+!backend/data/normative/.gitkeep
+
+# Backups
+backups/
+*.sql
+*.sql.gz
+
+# Ollama models (no commit)
+ollama_data/
+
+# Docker
+.dockerignore
+
+# Node.js / Next.js
+node_modules/
+.next/
+out/
+build/
+dist/
+.npm
+.yarn-integrity
+.pnpm-debug.log*
+.yarn/
+
+# Next.js specific
+next-env.d.ts
+.vercel
+.turbo
+
+# Frontend build
+frontend/build/
+frontend/.next/
+frontend/out/
+frontend/.cache/
+
+# Environment for frontend
+frontend/.env
+frontend/.env.local
+frontend/.env.development
+frontend/.env.production
+
+# Certificates and Keys (NEVER COMMIT)
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+*.keystore
+*.jks
+secrets/
+ssl/
+certificates/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Editor temporary files
+*~
+*.swp
+*.swo
+*.tmp
+*.bak
+*.orig
+
+# Backup files
+*_backup
+*_old
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+coverage/
+.hypothesis/
+
+# Production builds (don't commit)
+*.tar.gz
+*.zip
+frontend/build
+backend/dist
+
+# IDE
+*.iml
+.vscode/settings.json
+.vscode/tasks.json
+.vscode/launch.json
+.vscode/extensions.json
+.idea/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+
+# Redis dumps
+dump.rdb
+
+# ChromaDB (data)
+chroma_db/
+
+# PDF reports (generados)
+*.pdf
+reports/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
